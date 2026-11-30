@@ -11,3 +11,5 @@ wheels/
 
 # Data sets for ML
 data_sets/
+
+.DS_Store
