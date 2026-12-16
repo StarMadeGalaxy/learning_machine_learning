@@ -11,5 +11,6 @@ wheels/
 
 # Data sets for ML
 data_sets/
+trash/
 
-.DS_Store
+*.DS_Store
